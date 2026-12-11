@@ -4,7 +4,7 @@
   "salesName": "Rio",
   "whatsapp": "6285642304516",
   "phoneDisplay": "0856-4230-4516",
-  "waDefault": "Halo, saya mau tanya tentang OMODA 04 EV di Semarang.",
+  "waDefault": "Halo, saya mau tanya tentang OMODA O4 EV di Semarang.",
   "address": {
     "street": "Jl. Madukoro Raya No. 4-5, Tawangsari, Kec. Semarang Barat",
     "locality": "Semarang",
@@ -26,10 +26,10 @@
   },
   "seo": {
     "titleSuffix": "OMODA JAECOO Jawa Tengah",
-    "defaultDescription": "OMODA 04 EV untuk Jawa Tengah. Mobil listrik dgn jangkauan 553 km sekali cas, dilayani dari Semarang ke Solo, Kudus, Magelang, dan sekitarnya bersama Rio.",
+    "defaultDescription": "OMODA O4 EV untuk Jawa Tengah. Mobil listrik dgn jangkauan 553 km sekali cas, dilayani dari Semarang ke Solo, Kudus, Magelang, dan sekitarnya bersama Rio.",
     "locale": "id_ID",
-    "judulBeranda": "OMODA JAECOO Jawa Tengah - Mobil Listrik OMODA 04 EV",
-    "deskripsiBeranda": "OMODA 04 EV untuk seluruh Jawa Tengah. Mobil listrik jangkauan 553 km sekali cas, biaya operasional lebih hemat. Tanya Rio lewat WhatsApp.",
+    "judulBeranda": "OMODA JAECOO Jawa Tengah - Mobil Listrik OMODA O4 EV",
+    "deskripsiBeranda": "OMODA O4 EV untuk seluruh Jawa Tengah. Mobil listrik jangkauan 553 km sekali cas, biaya operasional lebih hemat. Tanya Rio lewat WhatsApp.",
     "deskripsiTentang": "Dealer JAECOO Semarang yang melayani seluruh Jawa Tengah. Alamat, jam buka, kota yang dijangkau, dan kontak Rio.",
     "modelPembuka": "untuk Jawa Tengah, mobil listrik penuh.",
     "modelPenutup": "Tanya jangkauan, pengisian daya, dan pengiriman ke kotamu lewat Rio.",
@@ -235,7 +235,7 @@
   ],
   "faqUmum": [
     {
-      "tanya": "Berapa jauh OMODA 04 EV bisa menempuh sekali pengisian?",
+      "tanya": "Berapa jauh OMODA O4 EV bisa menempuh sekali pengisian?",
       "jawab": "553 km berdasarkan pengukuran NEDC, memakai baterai LFP 65,05 kWh. Angka sebenarnya di jalan menyesuaikan gaya berkendara, beban, dan penggunaan pendingin kabin."
     },
     {
@@ -251,7 +251,7 @@
       "jawab": "Dealer JAECOO Semarang berada di Jl. Madukoro Raya No. 4-5, Tawangsari, Semarang Barat. Kami melayani Solo, Kendal, Demak, Kudus, Salatiga, dan kota lain di Jawa Tengah dengan pengiriman sampai alamat."
     },
     {
-      "tanya": "Kapan harga OMODA 04 EV keluar dan bagaimana cara memesannya?",
+      "tanya": "Kapan harga OMODA O4 EV keluar dan bagaimana cara memesannya?",
       "jawab": "Harga OTR diumumkan menjelang peluncuran resmi. Pemesanan dilakukan lewat WhatsApp: cek sisa kuota, pilih varian dan warna, lalu bayar tanda jadi untuk mengunci nomor urut beserta benefitnya."
     }
   ]
