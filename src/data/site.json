@@ -26,10 +26,10 @@
   },
   "seo": {
     "titleSuffix": "OMODA JAECOO Jawa Tengah",
-    "defaultDescription": "OMODA O4 EV untuk Jawa Tengah. Mobil listrik dgn jangkauan 553 km sekali cas, dilayani dari Semarang ke Solo, Kudus, Magelang, dan sekitarnya bersama Rio.",
+    "defaultDescription": "OMODA O4 EV untuk Jawa Tengah. Mobil listrik dgn pilihan jangkauan 400 km atau 600 km, dilayani dari Semarang ke Solo, Kudus, Magelang, dan sekitarnya bersama Rio.",
     "locale": "id_ID",
     "judulBeranda": "OMODA JAECOO Jawa Tengah - Mobil Listrik OMODA O4 EV",
-    "deskripsiBeranda": "OMODA O4 EV untuk seluruh Jawa Tengah. Mobil listrik jangkauan 553 km sekali cas, biaya operasional lebih hemat. Tanya Rio lewat WhatsApp.",
+    "deskripsiBeranda": "OMODA O4 EV untuk seluruh Jawa Tengah. Mobil listrik pilihan jangkauan 400 km atau 600 km, biaya operasional lebih hemat. Tanya Rio lewat WhatsApp.",
     "deskripsiTentang": "Dealer JAECOO Semarang yang melayani seluruh Jawa Tengah. Alamat, jam buka, kota yang dijangkau, dan kontak Rio.",
     "modelPembuka": "untuk Jawa Tengah, mobil listrik penuh.",
     "modelPenutup": "Tanya jangkauan, pengisian daya, dan pengiriman ke kotamu lewat Rio.",
@@ -76,7 +76,7 @@
       "slug": "ungaran",
       "rute": "Sekitar 30 menit lewat tol Semarang-Solo, keluar Banyumanik lalu Ungaran.",
       "sorot": "Paling dekat dari showroom. Banyak pembeli dari sini memakai mobilnya untuk pulang-pergi ke Semarang setiap hari.",
-      "ev": "Pulang-pergi Ungaran-Semarang setiap hari hanya memakai sebagian kecil dari jangkauan 553 km, jadi pengisian di rumah seminggu sekali umumnya cukup.",
+      "ev": "Pulang-pergi Ungaran-Semarang setiap hari hanya memakai sebagian kecil dari jangkauan 400 km, jadi pengisian di rumah seminggu sekali umumnya cukup.",
       "tanya": [
         [
           "Apakah tanjakan ke arah Ungaran membebani baterai?",
@@ -90,7 +90,7 @@
     },
     {
       "kota": "Kendal",
-      "catatan": "Sekitar 45 menit. Pulang-pergi setiap hari masih jauh di bawah jangkauan 553 km sekali pengisian.",
+      "catatan": "Sekitar 45 menit. Pulang-pergi setiap hari masih jauh di bawah jangkauan 400 km sekali pengisian.",
       "slug": "kendal",
       "rute": "Sekitar 45 menit ke arah barat lewat pantura atau tol Semarang-Batang.",
       "sorot": "Jalur barat, searah dengan kawasan industri Kaliwungu.",
@@ -152,7 +152,7 @@
       "tanya": [
         [
           "Apakah perlu mengisi daya di tengah perjalanan?",
-          "Untuk pulang-pergi Kudus-Semarang, tidak. Jarak totalnya masih jauh di bawah jangkauan 553 km sekali pengisian."
+          "Untuk pulang-pergi Kudus-Semarang, tidak. Jarak totalnya masih jauh di bawah jangkauan 400 km sekali pengisian."
         ],
         [
           "Bagaimana pengurusan STNK dan BPKB untuk pembeli Kudus?",
@@ -236,7 +236,7 @@
   "faqUmum": [
     {
       "tanya": "Berapa jauh OMODA O4 EV bisa menempuh sekali pengisian?",
-      "jawab": "553 km berdasarkan pengukuran NEDC, memakai baterai LFP 65,05 kWh. Angka sebenarnya di jalan menyesuaikan gaya berkendara, beban, dan penggunaan pendingin kabin."
+      "jawab": "400 km untuk varian jangkauan 400 km, dan 600 km untuk varian 600 km. Angka sebenarnya di jalan menyesuaikan gaya berkendara, beban, dan penggunaan pendingin kabin."
     },
     {
       "tanya": "Bagaimana cara mengisi dayanya di rumah?",
